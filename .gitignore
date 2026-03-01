@@ -1,0 +1,17 @@
+# Node modules
+**/node_modules/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment
+**/.env
+
+# Build outputs
+frontend/dist/
+backend/public/
+
+# Editor directories
+.vscode/
